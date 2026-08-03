@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Martin Dupont - Médecin Généraliste</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-stethoscope"></i>
+                <span>Dr. Martin Dupont</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#blog">Blog Santé</a></li>
+                <li><a href="#apropos">À Propos</a></li>
+                <li><a href="#contact" class="btn-rdv">Prendre RDV</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="accueil" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Votre santé, ma priorité</h1>
+                <p>Médecine générale, prévention et suivi personnalisé pour toute la famille.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary">Consultation</a>
+                    <a href="#blog" class="btn-secondary">Lire le blog</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="doctor-card">
+                    <div class="doctor-avatar">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Dr. Martin Dupont</h3>
+                    <p>Médecin Généraliste</p>
+                    <div class="specialties">
+                        <span><i class="fas fa-check-circle"></i> 15 ans d'expérience</span>
+                        <span><i class="fas fa-check-circle"></i> Urgences</span>
+                        <span><i class="fas fa-check-circle"></i> Pédiatrie</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Mes Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Consultations Générales</h3>
+                    <p>Suivi médical complet, diagnostic et traitement des pathologies courantes.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <h3>Pédiatrie</h3>
+                    <p>Suivi des enfants de 0 à 16 ans, vaccinations et conseils aux parents.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Bilan de Santé</h3>
+                    <p>Examens préventifs, dépistages et conseils hygiéno-diététiques.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Visites à Domicile</h3>
+                    <p>Consultations à domicile pour patients à mobilité réduite.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <h2 class="section-title">Blog Santé & Bien-être</h2>
+            <p class="section-subtitle">Conseils médicaux, prévention et actualités santé</p>
+            
+            <div class="blog-grid">
+                <!-- Article 1 -->
+                <article class="blog-card featured">
+                    <div class="blog-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-apple-alt"></i>
+                        </div>
+                        <span class="category">Nutrition</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> 15 Mars 2024</span>
+                            <span><i class="far fa-clock"></i> 5 min de lecture</span>
+                        </div>
+                        <h3>Les 10 règles d'une alimentation équilibrée</h3>
+                        <p>Découvrez les principes fondamentaux pour une nutrition saine au quotidien. Conseils pratiques et exemples de menus...</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-running"></i>
+                        </div>
+                        <span class="category">Sport</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> 12 Mars 2024</span>
+                            <span><i class="far fa-clock"></i> 4 min de lecture</span>
+                        </div>
+                        <h3>Activité physique : combien de temps par jour ?</h3>
+                        <p>Les recommandations officielles pour maintenir une bonne santé cardiovasculaire et musculaire.</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <span class="category">Bien-être mental</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> 10 Mars 2024</span>
+                            <span><i class="far fa-clock"></i> 6 min de lecture</span>
+                        </div>
+                        <h3>Gérer le stress au quotidien</h3>
+                        <p>Techniques de relaxation et conseils pratiques pour réduire l'anxiété dans votre vie professionnelle et personnelle.</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-bed"></i>
+                        </div>
+                        <span class="category">Sommeil</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> 8 Mars 2024</span>
+                            <span><i class="far fa-clock"></i> 4 min de lecture</span>
+                        </div>
+                        <h3>Les secrets d'un bon sommeil</h3>
+                        <p>Comment améliorer la qualité de vos nuits pour une meilleure récupération physique et mentale.</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-syringe"></i>
+                        </div>
+                        <span class="category">Prévention</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> 5 Mars 2024</span>
+                            <span><i class="far fa-clock"></i> 3 min de lecture</span>
+                        </div>
+                        <h3>Vaccinations : le calendrier 2024</h3>
+                        <p>Mise à jour des vaccins recommandés pour enfants et adultes selon les dernières directives sanitaires.</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Article 6 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-first-aid"></i>
+                        </div>
+                        <span class="category">Urgences</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> 1 Mars 2024</span>
+                            <span><i class="far fa-clock"></i> 5 min de lecture</span>
+                        </div>
+                        <h3>Les gestes qui sauvent</h3>
+                        <p>Apprenez les bases du secourisme : PLS, massage cardiaque, utilisation du défibrillateur.</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="blog-cta">
+                <a href="#" class="btn-primary">Voir tous les articles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="apropos" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>À propos du Dr. Martin Dupont</h2>
+                    <p>Diplômé de la Faculté de Médecine de Paris, j'exerce la médecine générale depuis plus de 15 ans avec passion et dévouement.</p>
+                    <p>Mon approche se veut humaine et globale, prenant en compte non seulement les symptômes mais aussi l'environnement et le mode de vie de chaque patient.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>15+</h3>
+                            <p>Années d'expérience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5000+</h3>
+                            <p>Patients suivis</p>
+                        </div>
+                        <div class="stat">
+                            <h3>98%</h3>
+                            <p>Satisfaction</p>
+                        </div>
+                    </div>
+                    <div class="certifications">
+                        <h4>Certifications & Formations</h4>
+                        <ul>
+                            <li><i class="fas fa-certificate"></i> Médecine d'Urgence</li>
+                            <li><i class="fas fa-certificate"></i> Pédiatrie Générale</li>
+                            <li><i class="fas fa-certificate"></i> Nutrition Clinique</li>
+                            <li><i class="fas fa-certificate"></i> ECG et Cardiologie</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="placeholder-img-large">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Prendre Rendez-vous</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>123 Avenue de la Santé<br>75014 Paris, France</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p>01 23 45 67 89</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>contact@dr-dupont.fr</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horaires</h4>
+                            <p>Lun-Ven: 8h30-19h<br>Sam: 9h-12h</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="rdvForm">
+                    <h3>Demande de rendez-vous</h3>
+                    <div class="form-group">
+                        <input type="text" placeholder="Nom complet" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Téléphone" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Type de consultation</option>
+                            <option value="general">Consultation générale</option>
+                            <option value="pediatrie">Pédiatrie</option>
+                            <option value="urgence">Urgence</option>
+                            <option value="bilan">Bilan de santé</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Message (optionnel)" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Envoyer la demande</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Dr. Martin Dupont</h3>
+                    <p>Médecine générale et soins personnalisés pour toute la famille.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Urgences</h4>
+                    <p>En cas d'urgence vitale, composez le <strong>15</strong> (SAMU) ou le <strong>112</strong> (numéro européen).</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Dr. Martin Dupont. Tous droits réservés. | <a href="#">Mentions légales</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
